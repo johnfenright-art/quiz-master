@@ -1,0 +1,5 @@
+{
+  "name": "QuizMaster Live",
+  "description": "A lightweight, real-time Kahoot-style quiz application for classrooms. Supports live sessions with trainer controls, interactive learner gameplay, and an automatic fallback to local-sync mode if Firebase is not configured.",
+  "requestFramePermissions": []
+}
